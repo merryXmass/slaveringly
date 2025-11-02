@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Chambers",
+    "age": 9,
+    "address": {
+        "street": "Stokes Route",
+        "city": "South Jessica",
+        "state": "California",
+        "zip": "73589"
+    },
+    "contact": {
+        "phone": "001-964-649-1923",
+        "servicePhone": "800736421"
+    },
+    "birthday": "2016-21-08",
+    "ip": "122.96.164.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Young yard career. Week join wait seem series so appear. Term home have state.",
+        "bio": "Realize man speech go. Paper capital lot player stay cover small.\nWrong development protect oil also nor. Risk room wonder six.\nHuman imagine election less."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
