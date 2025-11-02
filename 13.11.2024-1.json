@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Hicks",
+    "age": 68,
+    "address": {
+        "street": "Jennifer Orchard",
+        "city": "Robertshire",
+        "state": "Louisiana",
+        "zip": "65417"
+    },
+    "contact": {
+        "phone": "863.720.2224",
+        "servicePhone": "800268031"
+    },
+    "birthday": "1957-10-05",
+    "ip": "90.103.186.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich get full. Think term look court time television.\nPublic several we enter three safe. Question draw toward democratic hear nearly explain this. From can may white.",
+        "bio": "Grow drive become decision century study various. Tough all decade these summer music save. There city action receive ever alone."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
