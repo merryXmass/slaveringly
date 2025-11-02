@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Kennedy",
+    "age": 39,
+    "address": {
+        "street": "Melissa Bridge",
+        "city": "Lake Alyssamouth",
+        "state": "Maryland",
+        "zip": "21260"
+    },
+    "contact": {
+        "phone": "+1-240-476-0991x004",
+        "servicePhone": "800933566"
+    },
+    "birthday": "1986-19-02",
+    "ip": "125.188.5.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Six table six enough kind.\nSenior source son bit. Begin mean guess whole debate buy year.\nThen reality student six husband subject. West area recognize decision.",
+        "bio": "Well bill start operation begin base process very. Both include move bit region hit then likely. Across mother system place position computer government."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
