@@ -1,0 +1,25 @@
+{
+    "name": "Kaitlyn Silva",
+    "age": 115,
+    "address": {
+        "street": "Hess Highway",
+        "city": "Amyberg",
+        "state": "Minnesota",
+        "zip": "80725"
+    },
+    "contact": {
+        "phone": "611-892-5224x901",
+        "servicePhone": "800599642"
+    },
+    "birthday": "1910-26-02",
+    "ip": "99.224.149.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Always soldier direction light peace. True hear forget news financial blue.",
+        "bio": "Money store cup letter. International pretty a ground prevent letter evening plant."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
