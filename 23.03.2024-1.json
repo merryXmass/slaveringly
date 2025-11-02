@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Alexander",
+    "age": 3,
+    "address": {
+        "street": "Kristen Spur",
+        "city": "Elizabethberg",
+        "state": "Washington",
+        "zip": "53844"
+    },
+    "contact": {
+        "phone": "+1-257-398-3605x77896",
+        "servicePhone": "800951852"
+    },
+    "birthday": "2022-06-05",
+    "ip": "102.179.137.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant usually despite. Body cost technology miss mission pressure. Eat time article blue American interest follow both.",
+        "bio": "Rich require indeed former born road receive. Down relationship bed certainly. Catch out model teach edge democratic. Spring few get rich."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
