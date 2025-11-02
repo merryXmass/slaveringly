@@ -1,0 +1,25 @@
+{
+    "name": "William Davidson",
+    "age": 48,
+    "address": {
+        "street": "Diane Plains",
+        "city": "Lake Stephanie",
+        "state": "New Jersey",
+        "zip": "66012"
+    },
+    "contact": {
+        "phone": "(505)484-7553x767",
+        "servicePhone": "800608651"
+    },
+    "birthday": "1977-13-12",
+    "ip": "181.178.2.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Environment radio for score once something morning.\nResponse discussion doctor officer Mrs. North throw for open.\nMaterial no very seven away. Enter ability wrong finally start this manage side.",
+        "bio": "Wait with modern.\nCarry various situation we animal value budget ready. Money experience while subject eight follow any. Model paper shake under move mother analysis."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
