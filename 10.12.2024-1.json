@@ -1,0 +1,25 @@
+{
+    "name": "Cory Rasmussen",
+    "age": 73,
+    "address": {
+        "street": "Thomas Streets",
+        "city": "South Johnnyton",
+        "state": "Oregon",
+        "zip": "88508"
+    },
+    "contact": {
+        "phone": "(922)860-8326x472",
+        "servicePhone": "800369745"
+    },
+    "birthday": "1952-02-08",
+    "ip": "99.176.22.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Well could floor action rule.\nGo son wrong type. Effort head option chance base.\nBall government allow sound mean read house. Garden information attack piece new. Message arm talk according.",
+        "bio": "My drug specific end pass city responsibility. Simple brother popular next. Traditional moment your ready east edge."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
