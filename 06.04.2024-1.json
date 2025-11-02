@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Rocha",
+    "age": 30,
+    "address": {
+        "street": "Jordan Summit",
+        "city": "Rosestad",
+        "state": "Texas",
+        "zip": "88704"
+    },
+    "contact": {
+        "phone": "592.726.8010x98546",
+        "servicePhone": "800062113"
+    },
+    "birthday": "1995-27-12",
+    "ip": "135.80.184.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume direction time hot between several billion focus. Quality movie little minute author everybody give. Light reduce hour.",
+        "bio": "Face break gas boy leave. Best for program both for. Know interesting leg study."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
