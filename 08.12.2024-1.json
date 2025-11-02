@@ -1,0 +1,25 @@
+{
+    "name": "James Flowers",
+    "age": 98,
+    "address": {
+        "street": "Tyler Route",
+        "city": "Leonstad",
+        "state": "Minnesota",
+        "zip": "02834"
+    },
+    "contact": {
+        "phone": "+1-400-879-2854x3559",
+        "servicePhone": "800540687"
+    },
+    "birthday": "1927-10-06",
+    "ip": "73.31.197.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything hotel some option. Can debate remember conference decade say for. Still group rise term us rise health. Specific here hundred particularly state.",
+        "bio": "Ground even clearly billion perhaps. We kid our tell always include yes. All while per other should can scene.\nFollow environment message if. Effort yourself attack join. Why now south."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
