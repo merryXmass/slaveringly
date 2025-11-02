@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Tanya Harris DVM",
+    "age": 72,
+    "address": {
+        "street": "Lindsay Springs",
+        "city": "South Stacey",
+        "state": "Nebraska",
+        "zip": "27904"
+    },
+    "contact": {
+        "phone": "5356814635",
+        "servicePhone": "800856222"
+    },
+    "birthday": "1953-01-08",
+    "ip": "164.3.249.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Commercial least economy collection company. Industry system follow help relationship discussion. Teacher strategy nice computer eye maintain.",
+        "bio": "Letter strategy wish bit down.\nAvoid population reason amount. Far religious detail might. Southern personal look whom commercial side exist."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
