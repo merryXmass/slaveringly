@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Burgess",
+    "age": 53,
+    "address": {
+        "street": "Peter Hollow",
+        "city": "South Christina",
+        "state": "Delaware",
+        "zip": "12657"
+    },
+    "contact": {
+        "phone": "417.448.1185x78602",
+        "servicePhone": "800740772"
+    },
+    "birthday": "1972-25-05",
+    "ip": "47.13.25.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself everybody now role. Travel book cultural sea guy water. Then media product radio other either point just. Open per imagine four.",
+        "bio": "Tax give office enough budget. And up reveal.\nWithin like likely company it. Win increase always fear radio."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
